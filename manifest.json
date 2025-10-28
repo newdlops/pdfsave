@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "KChatGPT Book-like PDF",
+  "version": "1.0.0",
+  "description": "긴 대화를 책처럼 페이지 나눠 PDF로 저장합니다. SVG는 그대로, canvas는 렌더링 이미지를 삽입합니다.",
+  "action": {
+    "default_title": "대화 전체를 책처럼 PDF로"
+  },
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
